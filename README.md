@@ -1,48 +1,30 @@
-<h1 align="center">Hola, soy Saulo 👋</h1>
-<h3 align="center">Datos · Business Intelligence · Machine Learning · Manufactura</h3>
+# Hola, soy Saulo Pérez 👋
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:TU-CORREO"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://komarev.com/ghpvc/?username=Schepelus&color=blue&style=for-the-badge" alt="Visitas">
-</p>
+**Analista de Datos y BI** con 12 años en manufactura de alimentos y bebidas. Convierto datos de planta en decisiones: tableros, estadística aplicada y automatización.
+*Data & BI Analyst with 12 years in food & beverage manufacturing — dashboards, applied statistics and process automation.*
+
+📍 Ciudad de Guatemala · Abierto a roles presenciales, híbridos y remotos
 
 ---
 
-## 🧑‍💻 Sobre mí
+### 🔧 Herramientas
+`Python` `pandas` `Power BI` `Tableau` `Tableau Prep` `Power Automate` `Power Apps` `Estadística (ANOVA, Gage R&R, SPC)` `SQL / DuckDB (en curso)` `scikit-learn (en curso)`
 
-- 🇬🇹 Basado en Guatemala.
-- 🏭 Experiencia en la industria alimentaria y de manufactura: procesos, calidad y mejora continua.
-- 📊 Transformo datos operativos en decisiones: dashboards, KPIs y modelos predictivos.
-- 🤖 Actualmente aprendiendo / trabajando en: **[Automatización, Agentes]**.
-- 💬 Pregúntame sobre: Python, SQL, Power BI, análisis de procesos.
+### 📊 Lo que he hecho en planta (datos confidenciales, no publicados)
+- Tableros de desempeño en Power BI y Tableau, consultados por 15 personas de calidad y producción.
+- Análisis de mermas en Python: hallazgos que mejoraron 2 % la merma de los 5 productos de mayor valor.
+- Detección de desviaciones en retortas a partir de lecturas de temperatura cada 30 s.
+- Automatizaciones con Power Platform que eliminan 2 h 30 min de trabajo manual al día.
 
-## 🛠️ Tecnologías
+### 🚀 Portafolio en construcción (datos sintéticos o abiertos)
+| # | Proyecto | Estado |
+|---|----------|--------|
+| 1 | Analítica de procesos: SPC, Gage R&R e inferencia + tablero | 🟡 En curso |
+| 2 | Mantenimiento predictivo y detección de anomalías con ML | ⚪ Próximo |
+| 3 | Automatización con IA: clasificación y resumen de no conformidades con un LLM | ⚪ Próximo |
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,r,postgres,mysql,git,github,vscode,,linux&theme=dark" alt="Skills">
-</p>
+### 🎓 Formación
+Licenciado en Química Biológica (USAC) · Máster en Dirección de Operaciones y Calidad (UNIR) · Black Belt Lean Six Sigma · Data Scientist in Python (DataCamp)
 
-![Pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-
-## 🚀 Proyectos destacados
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| [Kaizen](https://github.com/Schepelus/REPO) | Breve descripción del problema y el resultado. | Python, scikit-learn |
-| [In Tiem WF](https://github.com/Schepelus/REPO) | Dashboard de KPIs de producción. | Power BI, SQL |
-
-## 📈 Estadísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Schepelus&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Schepelus&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
-</p>
-
----
-
-<p align="center"><i>“Sin datos, solo eres otra persona con una opinión.” — W. Edwards Deming</i></p>
+### 📫 Contacto
+[LinkedIn](https://www.linkedin.com/in/saulo-perez-57822331/)
